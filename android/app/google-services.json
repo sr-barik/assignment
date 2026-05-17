@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "377228763822",
+    "project_id": "assignment-easemysol",
+    "storage_bucket": "assignment-easemysol.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:377228763822:android:47227471f00c9ef020833f",
+        "android_client_info": {
+          "package_name": "com.easemysolution.assignment"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOjTYGSY3lewd6g7eVUTIT39Tj0jO0OZM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
